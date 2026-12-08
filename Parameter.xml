@@ -1,0 +1,11 @@
+<suite name="Google open">
+<test name="parameter">
+<parameter name="passData" value="https://www.google.com/">
+</parameter>
+
+<classes>
+	<class name="practice.Pararameter_Code"/>
+</classes>
+</test>
+
+</suite>

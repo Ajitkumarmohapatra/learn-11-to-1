@@ -1,0 +1,28 @@
+
+# Maven build
+target/
+
+# Test reports
+test-output/
+allure-results/
+allure-report/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
